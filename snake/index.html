@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Snake</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<div class="app">
+		<header class="header">
+			<h1>Snake</h1>
+			<div class="controls">
+				<button id="btn-start" class="btn primary">Start</button>
+				<button id="btn-pause" class="btn">Pause</button>
+				<button id="btn-restart" class="btn">Restart</button>
+				<label class="speed">Speed
+					<select id="speed-select">
+						<option value="120">Slow</option>
+						<option value="90" selected>Normal</option>
+						<option value="60">Fast</option>
+						<option value="40">Insane</option>
+					</select>
+				</label>
+			</div>
+		</header>
+
+		<main class="main">
+			<canvas id="board" width="480" height="480" aria-label="Game board" role="img"></canvas>
+			<aside class="sidebar">
+				<div class="stat">
+					<div class="label">Score</div>
+					<div id="score" class="value">0</div>
+				</div>
+				<div class="stat">
+					<div class="label">High score</div>
+					<div id="high-score" class="value">0</div>
+				</div>
+				<div class="help">
+					<div class="label">How to play</div>
+					<ul>
+						<li>Arrow keys or WASD to move</li>
+						<li>Space to pause/resume</li>
+						<li>Eat apples, avoid walls and yourself</li>
+					</ul>
+				</div>
+			</aside>
+		</main>
+
+		<footer class="footer">
+			<div>Built with ❤️ — Mobile friendly: swipe to move</div>
+		</footer>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
