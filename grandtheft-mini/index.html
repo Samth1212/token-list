@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GrandTheft Mini</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div id="stats"></div>
+      <div id="wanted"></div>
+    </div>
+
+    <div id="help" class="visible">
+      <div class="panel">
+        <h1>GrandTheft Mini</h1>
+        <p>Drive fast, cause chaos, and escape the cops.</p>
+        <ul>
+          <li><b>W / Up</b>: Accelerate</li>
+          <li><b>S / Down</b>: Brake/Reverse</li>
+          <li><b>A / Left</b>: Steer Left</li>
+          <li><b>D / Right</b>: Steer Right</li>
+          <li><b>Space</b>: Handbrake</li>
+          <li><b>P</b>: Pause</li>
+          <li><b>H</b>: Toggle Help</li>
+          <li><b>R</b>: Reset</li>
+        </ul>
+        <p>Tip: Intersections are your friend. Shake the cops and rack up your score.</p>
+        <button id="startBtn">Play</button>
+      </div>
+    </div>
+
+    <canvas id="game"></canvas>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
